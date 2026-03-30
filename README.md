@@ -21,7 +21,7 @@ This project is a minimal but complete Proof of Concept for the OAuth 2.0 On-Beh
    - Validates delegated token for API B audience.
    - Returns identity claims.
 
-## Project Structure
+## Project Structure 
 
 ```text
 python-obo-demo/
